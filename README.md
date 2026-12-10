@@ -10,6 +10,30 @@ phone minutes). Bring your own keys — nothing is stored anywhere except your o
 - 🛡️ **Safe by default** — every Twilio request is signature-verified, outbound calling needs your `ADMIN_KEY`, secrets never reach the browser
 - 🤖 **Self-maintaining** — tests on every push, weekly health + trends report (see below)
 
+<!-- AUTO-SEO:START -->
+> **Summary:** An open-source voice agent with a browser dashboard and a Twilio phone-calling backend built with Vercel serverless functions. The README also describes deployment, configuration, tests, and automated maintenance.
+
+**Keywords:** open-source · vercel · agent · serverless · n8n · groq · voice-ai · twilio · calling · javascript
+
+### FAQ
+
+**How does the serverless phone agent work?**  
+Twilio sends each caller sentence to /api/voice; the function asks the model, replies with spoken text, and listens again. A reply typically takes 1–3 seconds.
+
+**What is needed to deploy the agent?**  
+Set GROQ_API_KEY, TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_PHONE_NUMBER, and ADMIN_KEY in Vercel, then use the dashboard’s setup check and connect your Twilio number.
+
+**How do I run the tests?**  
+Run `npm i --no-save jsdom` and then `node tests/run.js`.
+
+### Related projects
+- [ai-web-agent](https://github.com/musman550/ai-web-agent): Autonomous AI browser agent for Chrome (MV3) + standalone Python/Playwright agent. Inspect pages, plan, click/type, read
+- [musfiraai-free-tools](https://github.com/musman550/musfiraai-free-tools): Free, open source browser tools by musfiraai: no signup, no uploads. YouTube: Automate With Musfira AI
+- [Website](https://musfiraai.com)
+
+<sub>Generated automatically from this repository's own content. [How this works](https://musman550.github.io/github-traffic-analytics-dashboard/optimizer/)</sub>
+<!-- AUTO-SEO:END -->
+
 ## Quick start (auto mode — about 3 minutes)
 1. Press **Deploy** on the page (or open
    `https://vercel.com/new/clone?repository-url=https://github.com/musman550/ai-calling-agent-top-free`).
